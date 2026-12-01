@@ -19,7 +19,7 @@ flowchart LR
   SAVED -->|成功| LOCATE[关闭并定位保存任务]
   SAVED -->|失败| DRAFT[保留草稿 / 说明计时保护 / 继续编辑]
   REPEAT[自然到点或手动完成 / 循环插入下一期] --> ID[Store成功完成 / 按原ID返回 / 取消原提醒]
-  TREE[真实tests树 / 9个唯一Passed测试与设备耗时] --> EVIDENCE[关联summary与38具名场景]
+  TREE[真实tests树 / 12个唯一Passed测试与设备耗时] --> EVIDENCE[关联summary与45具名场景]
   EVIDENCE --> REVIEW[执行相关云端验证时核对同源证据 / 长文本与草稿]
   TREE --> DIAG[成功或失败的逐测试诊断 / 不替代验收]
   BUILD[10分钟构建与启动 / 二者并行] --> READY[双成功记录实际UDID]
